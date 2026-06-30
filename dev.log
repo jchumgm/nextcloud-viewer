@@ -1,0 +1,16 @@
+
+> nextcloud-calendar-viewer@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.8s
+ ○ Compiling /api/calendar ...
+ ✓ Compiled /api/calendar in 593ms (61 modules)
+ ⚠ fetch for https://kalendarz.umgm.pl/remote.php/dav/public-calendars/HP3WC67jcYpp84os on /api/calendar specified "cache: no-store" and "revalidate: 0", only one should be specified.
+ GET /api/calendar?start=2026-06-01&end=2026-07-06&ctag=http%3A%2F%2Fsabre.io%2Fns%2Fsync%2F10 200 in 3499ms
+ ⚠ fetch for https://kalendarz.umgm.pl/remote.php/dav/public-calendars/HP3WC67jcYpp84os on /api/calendar specified "cache: no-store" and "revalidate: 0", only one should be specified.
+ GET /api/calendar?start=2026-06-01&end=2026-07-06&ctag=http%3A%2F%2Fsabre.io%2Fns%2Fsync%2F10 200 in 516ms

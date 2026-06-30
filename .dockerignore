@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+build
+.env
+.env*.local
+*.log
+*.pem
+*.tsbuildinfo
+.DS_Store
+.git
+.gitignore
+README.md
+Dockerfile
+.dockerignore
+npm-debug.log*
+pnpm-debug.log*

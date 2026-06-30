@@ -1,0 +1,95 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e6]:
+        - heading "Wydział Sołectw (kalendarze)" [level=1] [ref=e7]
+        - generic [ref=e8]: kalendarze · tylko do odczytu
+      - generic [ref=e9]:
+        - button "Poprzedni miesiąc" [ref=e10] [cursor=pointer]: ‹
+        - generic [ref=e11]: Lipiec 2026
+        - button "Następny miesiąc" [ref=e12] [cursor=pointer]: ›
+        - button "Dzisiaj" [ref=e13] [cursor=pointer]
+      - generic [ref=e14]:
+        - generic "Na żywo" [ref=e15]: Na żywo
+        - generic [ref=e17]: 15:29:01
+        - button "Odśwież" [ref=e18] [cursor=pointer]
+    - main [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: 1 wydarzenie w widocznym zakresie
+        - generic [ref=e22]: "Nawigacja: ← → · Dzisiaj: T · Szczegóły: kliknij wydarzenie"
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e25]: Pn
+          - generic [ref=e26]: Wt
+          - generic [ref=e27]: Śr
+          - generic [ref=e28]: Cz
+          - generic [ref=e29]: Pt
+          - generic [ref=e30]: So
+          - generic [ref=e31]: Nd
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - generic [ref=e34]:
+              - generic [ref=e36]: "29"
+              - generic [ref=e38]: "30"
+              - generic [ref=e40]: "1"
+              - generic [ref=e42]: "2"
+              - generic [ref=e44]: "3"
+              - generic [ref=e46]: "4"
+              - generic [ref=e48]: "5"
+            - button "Urlop Pana Naczelnika 🙂" [active] [ref=e124] [cursor=pointer]:
+              - generic [ref=e125]: Urlop Pana Naczelnika 🙂
+          - generic [ref=e50]:
+            - generic [ref=e52]: "6"
+            - generic [ref=e54]: "7"
+            - generic [ref=e56]: "8"
+            - generic [ref=e58]: "9"
+            - generic [ref=e60]: "10"
+            - generic [ref=e62]: "11"
+            - generic [ref=e64]: "12"
+          - generic [ref=e68]:
+            - generic [ref=e70]: "13"
+            - generic [ref=e72]: "14"
+            - generic [ref=e74]: "15"
+            - generic [ref=e76]: "16"
+            - generic [ref=e78]: "17"
+            - generic [ref=e80]: "18"
+            - generic [ref=e82]: "19"
+          - generic [ref=e87]:
+            - generic [ref=e89]: "20"
+            - generic [ref=e91]: "21"
+            - generic [ref=e93]: "22"
+            - generic [ref=e95]: "23"
+            - generic [ref=e97]: "24"
+            - generic [ref=e99]: "25"
+            - generic [ref=e101]: "26"
+          - generic [ref=e106]:
+            - generic [ref=e108]: "27"
+            - generic [ref=e110]: "28"
+            - generic [ref=e112]: "29"
+            - generic [ref=e114]: "30"
+            - generic [ref=e116]: "31"
+            - generic [ref=e118]: "1"
+            - generic [ref=e120]: "2"
+    - generic [ref=e127]:
+      - generic [ref=e128]:
+        - button "Zamknij" [ref=e130] [cursor=pointer]: ×
+        - heading "Urlop Pana Naczelnika 🙂" [level=2] [ref=e131]
+        - generic [ref=e132]:
+          - generic [ref=e133]: Wydarzenie
+          - generic [ref=e134]: Brak statusu
+      - generic [ref=e135]:
+        - generic [ref=e136]:
+          - generic [ref=e137]: Termin
+          - generic [ref=e138]:
+            - strong [ref=e139]: Poniedziałek
+            - text: 29 czerwca 2026, 08:00 – 2 lipca 2026, 16:00
+        - generic [ref=e140]:
+          - generic [ref=e141]: Czas trwania
+          - generic [ref=e142]: 3 dni 8 godzin
+        - generic [ref=e143]:
+          - generic [ref=e144]: Organizator
+          - generic [ref=e145]: Klaudia Suzdorf (klasuz@kalendarz.umgm.pl)
+        - generic [ref=e146]:
+          - generic [ref=e147]: Strefa
+          - generic [ref=e148]: Europe/Warsaw
+  - alert [ref=e123]

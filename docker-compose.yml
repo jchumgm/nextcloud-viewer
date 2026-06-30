@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    container_name: nextcloud-viewer
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-3000}:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - NEXTCAL_BASE=${NEXTCAL_BASE}
+      - NEXTCAL_TOKEN=${NEXTCAL_TOKEN}
+      - NEXTCAL_PUBLIC_PATH=${NEXTCAL_PUBLIC_PATH:-public-calendars}
+      - NEXTCAL_ALLOWED_HOSTS=${NEXTCAL_ALLOWED_HOSTS}
+      - NEXTCAL_PRESETS=${NEXTCAL_PRESETS}

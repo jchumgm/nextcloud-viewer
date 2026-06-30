@@ -1,0 +1,56 @@
+[    3711ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://kalendarz.umgm.pl/remote.php/dav/principals/calendar-resources/:0
+[    3774ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://kalendarz.umgm.pl/remote.php/dav/principals/calendar-rooms/:0
+[   62883ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  122869ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  182874ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  242883ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  302882ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  362880ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  422878ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  482880ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  542881ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  602875ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  662883ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  722874ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  782874ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  842879ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  902872ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[  962886ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[ 1022876ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401
+[ 1082881ms] TypeError: Cannot read properties of undefined (reading 'findAllCalendars')
+    at p (https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:246727)
+    at https://kalendarz.umgm.pl/apps/calendar/js/calendar-main.js?v=554e5098-0:2:5898401

@@ -1,0 +1,48 @@
+[    2580ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[    2973ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///./node_modules/.pnpm/react-dom@18.3.1_react@18.3.1/node_modules/react-dom/cjs/react-dom.development.js:29889
+[    3040ms] TypeError: __webpack_modules__[moduleId] is not a function
+    at __webpack_require__ (file://D:\CODE\AI\nextcloud-viewer\.next\server\webpack-runtime.js:33:42)
+    at eval (webpack-internal:///(rsc)/./node_modules/.pnpm/next@14.2.35_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-app-loader.js?name=app%2Fpage&page=%2Fpage&appPaths=%2Fpage&pagePath=private-next-app-dir%2Fpage.tsx&appDir=D%3A%5CCODE%5CAI%5Cnextcloud-viewer%5Capp&pageExtensions=tsx&pageExtensions=ts&pageExtensions=jsx&pageExtensions=js&rootDir=D%3A%5CCODE%5CAI%5Cnextcloud-viewer&isDev=true&tsconfigPath=tsconfig.json&basePath=&assetPrefix=&nextConfigOutput=&preferredRegion=&middlewareConfig=e30%3D!:10:120)
+    at (rsc)/./node_modules/.pnpm/next@14.2.35_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-app-loader.js?name=app%2Fpage&page=%2Fpage&appPaths=%2Fpage&pagePath=private-next-app-dir%2Fpage.tsx&appDir=D%3A%5CCODE%5CAI%5Cnextcloud-viewer%5Capp&pageExtensions=tsx&pageExtensions=ts&pageExtensions=jsx&pageExtensions=js&rootDir=D%3A%5CCODE%5CAI%5Cnextcloud-viewer&isDev=true&tsconfigPath=tsconfig.json&basePath=&assetPrefix=&nextConfigOutput=&preferredRegion=&middlewareConfig=e30%3D! (file://D:\CODE\AI\nextcloud-viewer\.next\server\app\page.js:88:1)
+    at __webpack_require__ (file://D:\CODE\AI\nextcloud-viewer\.next\server\webpack-runtime.js:33:42)
+    at __webpack_exec__ (file://D:\CODE\AI\nextcloud-viewer\.next\server\app\page.js:333:39)
+    at <unknown> (file://D:\CODE\AI\nextcloud-viewer\.next\server\app\page.js:334:170)
+    at __webpack_require__.X (file://D:\CODE\AI\nextcloud-viewer\.next\server\webpack-runtime.js:163:21)
+    at <unknown> (file://D:\CODE\AI\nextcloud-viewer\.next\server\app\page.js:334:47)
+    at Object.<anonymous> (file://D:\CODE\AI\nextcloud-viewer\.next\server\app\page.js:337:3)
+    at Module._compile (node:internal/modules/cjs/loader:1830:14)
+    at Object..js (node:internal/modules/cjs/loader:1961:10)
+    at Module.load (node:internal/modules/cjs/loader:1553:32)
+    at Module._load (node:internal/modules/cjs/loader:1355:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1576:12)
+    at mod.require (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:153:16)
+    at requirePage (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\require.js:109:84)
+    at <unknown> (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\load-components.js:103:84)
+    at async loadComponentsImpl (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\base-server.js:818:17)
+    at async (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\dev\next-dev-server.js:339:20)
+    at async Span.traceAsyncFn (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (file://D:\CODE\AI\nextcloud-viewer\node_modules\next\dist\server\lib\start-server.js:141:13)
+[    3034ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/.pnpm/next@14.2.35_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[    3056ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/favicon.ico:0
+[   24766ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///./node_modules/.pnpm/next@14.2.35_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:63
+[   28121ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///./node_modules/.pnpm/next@14.2.35_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:63
+[   31485ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///./node_modules/.pnpm/next@14.2.35_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:63
+[   35939ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/.pnpm/next@14.2.35_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[   35975ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///./node_modules/.pnpm/next@14.2.35_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:221
+[   37552ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///./node_modules/.pnpm/next@14.2.35_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:221
+[   39166ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/webpack/7a054b7e99e01c8b.webpack.hot-update.json:0
+[   39167ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///./node_modules/.pnpm/next@14.2.35_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:349
+[   40866ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@14.2.35_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:38559
